@@ -1,0 +1,12 @@
+.portal .sidebar-account-collapsed{display:none}
+@media(min-width:951px){
+ .portal.engineering-shell.menu-collapsed .sidebar-account{position:relative;justify-content:center;padding:14px 6px;overflow:visible}
+ .portal.engineering-shell.menu-collapsed .sidebar-account-expanded{display:none}
+ .portal.engineering-shell.menu-collapsed .sidebar-account-collapsed{display:block;position:relative;font-size:12px}
+ .portal .sidebar-account-collapsed summary{list-style:none;cursor:pointer;width:42px;height:42px;font-size:11px}
+ .portal .sidebar-account-collapsed summary::-webkit-details-marker{display:none}
+ .portal .sidebar-account-collapsed summary:focus-visible{outline:2px solid #8ec5ff;outline-offset:3px}
+ .sidebar-account-popup{position:absolute;left:calc(100% + 12px);bottom:0;width:150px;background:#fff;border:1px solid #dce7f0;padding:7px;border-radius:9px;box-shadow:0 8px 28px #102c4930;z-index:65}
+ .sidebar-account-popup button{display:flex;align-items:center;gap:10px;width:100%;border:0;border-radius:5px;padding:10px;background:#fff;color:#c33440;font-size:13px;font-weight:650}
+ .sidebar-account-popup button:hover{background:#fff0f1}
+}

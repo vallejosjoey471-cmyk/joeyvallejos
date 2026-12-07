@@ -1,0 +1,266 @@
+.engineering-workspace{--ew-ink:#153450;--ew-muted:#60768b;--ew-line:#dce7f0;--ew-blue:#0875ef}
+.engineering-workspace-pages{color:var(--ew-ink)}
+.engineering-workspace .ew-page-header{display:flex;align-items:center;justify-content:space-between;gap:24px;margin-bottom:24px}
+.engineering-workspace .ew-page-intro{display:flex;align-items:flex-start;gap:16px;min-width:0}
+.engineering-workspace .ew-page-icon{display:flex;align-items:center;justify-content:center;width:52px;height:52px;flex-shrink:0;border:1px solid #d4e5f5;background:#e7f1fc;color:#0b68c2;border-radius:12px}
+.engineering-workspace .ew-eyebrow{display:block;color:#58758f;font-size:10px;font-weight:750;letter-spacing:1.5px;line-height:1.5}
+.engineering-workspace .ew-page-header h1{font-size:27px;line-height:1.3;letter-spacing:-.8px;margin:5px 0 8px;font-weight:800;color:#143451}
+.engineering-workspace .ew-page-header p{font-size:13px;line-height:1.75;color:var(--ew-muted);max-width:580px;margin:0}
+.engineering-workspace .ew-office-tag{display:flex;align-items:center;gap:8px;font-size:11px;font-weight:650;color:#47647e;white-space:nowrap;padding:10px 12px;border:1px solid #d8e6ef;background:#f8fbfd;border-radius:6px}
+.engineering-workspace .ew-office-tag>span{width:6px;height:6px;border-radius:50%;background:#1d9675}
+.engineering-workspace .ew-button{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:40px;padding:10px 15px;background:#fff;border:1px solid var(--ew-line);border-radius:7px;color:#173e61;font-size:12px;font-weight:700;white-space:nowrap;cursor:pointer}
+.engineering-workspace .ew-button.primary{background:#0875ef;color:#fff;border-color:#0875ef;box-shadow:0 3px 7px #0875ef15}
+.engineering-workspace .ew-button:hover:not(:disabled){background:#edf5fd;filter:none}
+.engineering-workspace .ew-button.primary:hover:not(:disabled){background:#0564d1}
+.engineering-workspace .ew-summary-strip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));background:#fff;border:1px solid var(--ew-line);border-radius:10px;margin-bottom:24px;padding:20px 0;box-shadow:0 2px 5px #193e5c03}
+.engineering-workspace .ew-summary-strip>div{display:flex;align-items:center;gap:14px;padding:0 24px;border-right:1px solid #e6edf4;min-width:0}
+.engineering-workspace .ew-summary-strip>div:last-child{border-right:0}
+.engineering-workspace .ew-summary-icon{display:flex;align-items:center;justify-content:center;width:42px;height:42px;border-radius:9px;background:#edf4fc;color:#2673bf;flex-shrink:0}
+.engineering-workspace .ew-summary-strip>div:nth-child(2) .ew-summary-icon{background:#fff5e9;color:#b17a20}
+.engineering-workspace .ew-summary-strip>div:nth-child(3) .ew-summary-icon{background:#eaf6f0;color:#25855f}
+.engineering-workspace .ew-summary-strip>div>div>span{display:block;font-size:11px;line-height:1.6;color:#65798c}
+.engineering-workspace .ew-summary-strip strong{display:block;font-size:25px;line-height:1.4;color:#183b59;font-weight:800}
+.engineering-workspace .ew-records{background:#fff;border:1px solid var(--ew-line);border-radius:10px;overflow:hidden;box-shadow:0 3px 8px #143f6003}
+.engineering-workspace .ew-records-heading{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:22px 24px;border-bottom:1px solid #e7eef5}
+.engineering-workspace .ew-records-heading h2{font-size:16px;font-weight:800;margin:0 0 6px;letter-spacing:-.2px}
+.engineering-workspace .ew-records-heading p{font-size:12px;line-height:1.65;color:var(--ew-muted);margin:0}
+.engineering-workspace .ew-count{flex-shrink:0;color:#416786;background:#eef5fb;padding:7px 10px;border-radius:5px;font-size:10px;font-weight:700}
+.engineering-workspace .ew-filters{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:17px 24px;border-bottom:1px solid #e2eaf2}
+.engineering-workspace .ew-search{display:flex;align-items:center;gap:10px;min-width:240px;max-width:450px;flex:1;border:1px solid #d8e3ee;padding:0 12px;min-height:41px;border-radius:6px;color:#7790a6;background:#fff}
+.engineering-workspace .ew-search:focus-within{border-color:#3486d9;box-shadow:0 0 0 3px #0875ef0c}
+.engineering-workspace .ew-search input{width:100%;min-width:0;border:0;background:transparent;outline:0;font-size:12px;color:#24455f;padding:10px 0}
+.engineering-workspace .ew-search input::placeholder{color:#71859a}
+.engineering-workspace .ew-filter{display:flex;align-items:center;gap:8px;color:#6b8398;margin-left:auto;border:1px solid #d8e3ee;padding:0 12px;min-height:41px;border-radius:6px;background:#fff;max-width:100%}
+.engineering-workspace .ew-filter select{border:0;font-size:11px;color:#385973;background:transparent;padding:9px 2px;max-width:240px;min-width:130px}
+.engineering-workspace .ew-reset{border:0;background:none;color:#176bb6;font-size:11px;font-weight:650;padding:8px 2px}
+.engineering-workspace .ew-table-scroll{position:relative;width:100%;max-width:100%;overflow:auto}
+.engineering-workspace .ew-table{width:100%;border-collapse:collapse;table-layout:auto}
+.engineering-workspace .ew-table th{background:#f6f9fc;color:#61788e;font-size:10px;letter-spacing:.5px;font-weight:700;text-transform:uppercase;text-align:left;padding:14px 19px;border-bottom:1px solid #e0e9f2;white-space:nowrap}
+.engineering-workspace .ew-table td{padding:19px;border-bottom:1px solid #e8eef5;font-size:12px;color:#35516a;vertical-align:middle;line-height:1.65}
+.engineering-workspace .ew-table tbody tr:last-child td{border-bottom:0}
+.engineering-workspace .ew-table tbody tr:hover{background:#f9fcff}
+.engineering-workspace .ew-table td:nth-child(2){max-width:290px;min-width:190px}
+.engineering-workspace .ew-table td>strong{display:block;font-size:12px;color:#173c5c;font-weight:650;max-width:290px;overflow-wrap:anywhere}
+.engineering-workspace .ew-reference{border:0;padding:0;background:none;color:#076fad;text-align:left;font-size:12px;font-weight:750;white-space:nowrap}
+.engineering-workspace .ew-reference:hover{text-decoration:underline}
+.engineering-workspace .ew-cell-secondary{display:block;font-size:10px;line-height:1.6;color:#6c8093;margin-top:4px}
+.engineering-workspace .ew-status{display:inline-flex;align-items:center;gap:5px;padding:5px 8px;border-radius:5px;font-size:10px;font-weight:650;line-height:1.5;background:#edf4fd;color:#2c669d;white-space:normal;max-width:190px}
+.engineering-workspace .ew-status.positive{background:#eaf7ef;color:#24774f}.engineering-workspace .ew-status.warning{background:#fff5e4;color:#94651b}.engineering-workspace .ew-status.danger{background:#fcefee;color:#af5349}
+.engineering-workspace .ew-open-record{display:flex;align-items:center;justify-content:center;gap:8px;padding:8px 11px;background:#fff;border:1px solid #d7e5f1;border-radius:6px;font-size:11px;color:#286797;font-weight:650;white-space:nowrap;min-height:35px;margin-left:auto}
+.engineering-workspace .ew-open-record:hover:not(:disabled){border-color:#0875ef;background:#edf6ff;filter:none}
+.engineering-workspace .ew-document-label{display:flex;align-items:center;gap:7px;font-size:11px;color:#476b88;white-space:nowrap}
+.engineering-workspace .ew-finding{font-weight:500!important;font-size:12px!important;white-space:normal}.engineering-workspace .ew-finding-note{display:block;margin-top:7px;font-size:11px;color:#6b7f91;max-width:300px}
+.engineering-workspace .ew-table-footer{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:15px 24px;border-top:1px solid #e2eaf2;background:#fcfdff;font-size:11px;color:#6d8194}
+.engineering-workspace .ew-table-footer>div{display:flex;align-items:center;gap:12px}.engineering-workspace .ew-table-footer button{display:flex;align-items:center;justify-content:center;width:30px;height:30px;border:1px solid #dce7f0;border-radius:5px;background:#fff;color:#325c80}
+.engineering-workspace .ew-empty{text-align:center;padding:54px 24px 58px}.engineering-workspace .ew-empty>span{display:inline-flex;align-items:center;justify-content:center;width:64px;height:64px;background:#f1f6fb;border:1px solid #e0eaf3;border-radius:13px;color:#7795ae;margin-bottom:18px}.engineering-workspace .ew-empty h3{font-size:16px;margin-bottom:10px}.engineering-workspace .ew-empty p{font-size:12px;color:#6c8093;line-height:1.8;max-width:390px;margin:0 auto 16px}
+.engineering-workspace .ew-workspace-note{display:flex;align-items:center;gap:14px;margin-top:22px;padding:20px 22px;border-left:3px solid #84b7de;border-radius:0 7px 7px 0;background:#e8f1f8;color:#45718f}.engineering-workspace .ew-workspace-note>svg{flex-shrink:0}.engineering-workspace .ew-workspace-note strong{display:block;font-size:12px;color:#284f6c}.engineering-workspace .ew-workspace-note p{font-size:11px;line-height:1.8;color:#57778e;margin:5px 0 0}.engineering-workspace .ew-workspace-note button{display:flex;align-items:center;gap:7px;margin-left:auto;flex-shrink:0;border:0;background:none;color:#176cae;font-size:11px;font-weight:700}
+.engineering-workspace .ew-report-overview{display:grid;grid-template-columns:1fr 1.2fr;gap:30px;border:1px solid var(--ew-line);border-radius:10px;background:#fff;padding:26px;margin-bottom:24px}.engineering-workspace .ew-report-overview h2{font-size:19px;margin:9px 0}.engineering-workspace .ew-report-overview p{font-size:12px;line-height:1.8;color:var(--ew-muted);max-width:330px}.engineering-workspace .ew-report-total{display:flex;align-items:baseline;gap:11px;margin-top:22px}.engineering-workspace .ew-report-total strong{font-size:36px;line-height:1.3}.engineering-workspace .ew-report-total span{font-size:11px;color:#6d8194}.engineering-workspace .ew-report-bars{display:flex;flex-direction:column;justify-content:center;gap:16px}.engineering-workspace .ew-report-bar>div{display:flex;justify-content:space-between;gap:14px;font-size:11px;color:#4d6d87;margin-bottom:7px}.engineering-workspace .ew-report-bar>span{display:block;height:6px;border-radius:3px;background:#eef3f8;overflow:hidden}.engineering-workspace .ew-report-bar i{display:block;height:100%;background:#3b8bd6;border-radius:3px}.engineering-workspace .ew-report-bar:nth-child(2n) i{background:#3c9d91}
+.engineering-workspace .ew-sr-only{position:absolute;left:0;top:0;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);clip-path:inset(50%);white-space:nowrap;border:0}
+.engineering-workspace-pages button:focus-visible,.engineering-workspace-pages select:focus-visible{outline:2px solid #2382d9;outline-offset:3px}
+/* Existing Engineering dashboard and notification content share the same visual scale. */
+.engineering-workspace .engineering-dashboard .eng-banner{height:200px;border-radius:12px;margin-bottom:24px}
+.engineering-workspace .engineering-dashboard .eng-stat{min-height:115px;border:1px solid #dce7f0;border-radius:10px;box-shadow:0 3px 8px #143f6004}
+.engineering-workspace .engineering-dashboard .eng-card{border-radius:10px;border-color:#dce7f0;box-shadow:0 3px 8px #143f6003}.engineering-workspace .engineering-dashboard .eng-card-heading{padding:22px}
+.engineering-workspace .engineering-dashboard .eng-table th{padding-top:14px;padding-bottom:14px}.engineering-workspace .engineering-dashboard .eng-table td{padding-top:18px;padding-bottom:18px}.engineering-workspace .engineering-dashboard .eng-recent-footer{padding:15px 22px}
+.engineering-workspace .engineering-notifications .panel{border-radius:10px;border-color:#dce7f0}.engineering-workspace .engineering-notifications .notification{padding:22px 18px}.engineering-workspace .engineering-notifications .notification strong{font-size:13px}.engineering-workspace .engineering-notifications .notification p{font-size:12px}.engineering-workspace .engineering-notifications .notification small{font-size:10px}.engineering-workspace .engineering-notifications .notification>svg{width:18px;height:18px;color:#3485c4}.engineering-workspace .engineering-notifications .notification-link:hover:not(:disabled){background:#f2f7fc}
+@media(max-width:1200px){.engineering-workspace .ew-office-tag{display:none}.engineering-workspace .ew-summary-strip>div{padding:0 18px;gap:10px}.engineering-workspace .ew-table td,.engineering-workspace .ew-table th{padding-left:15px;padding-right:15px}.engineering-workspace .ew-table td:nth-child(2){min-width:170px}.engineering-workspace .ew-open-record>span{display:none}}
+@media(max-width:700px){.engineering-workspace .ew-page-header{align-items:flex-start;flex-direction:column;gap:16px}.engineering-workspace .ew-page-intro{gap:12px}.engineering-workspace .ew-page-icon{width:43px;height:43px}.engineering-workspace .ew-page-header h1{font-size:23px}.engineering-workspace .ew-page-header p{font-size:12px}.engineering-workspace .ew-summary-strip{padding:0;grid-template-columns:1fr;margin-bottom:20px}.engineering-workspace .ew-summary-strip>div{padding:15px 18px;border-right:0;border-bottom:1px solid #e6edf4;gap:13px}.engineering-workspace .ew-summary-strip>div:last-child{border-bottom:0}.engineering-workspace .ew-summary-strip>div>div{flex:1;display:flex;align-items:center;justify-content:space-between;gap:12px}.engineering-workspace .ew-summary-strip strong{font-size:23px}.engineering-workspace .ew-summary-icon{width:35px;height:35px}.engineering-workspace .ew-records-heading{padding:20px 17px;align-items:flex-start}.engineering-workspace .ew-records-heading h2{font-size:15px}.engineering-workspace .ew-count{font-size:9px;padding:5px 7px}.engineering-workspace .ew-filters{padding:15px 17px;gap:10px}.engineering-workspace .ew-search{min-width:0;flex-basis:100%;max-width:none}.engineering-workspace .ew-filter{margin:0;flex:1;min-width:0}.engineering-workspace .ew-filter select{min-width:0;max-width:100%;width:100%}.engineering-workspace .ew-table{min-width:650px}.engineering-workspace .ew-table-footer{padding:14px 17px;flex-direction:column;align-items:flex-start;gap:12px}.engineering-workspace .ew-table-footer>div{align-self:flex-end}.engineering-workspace .ew-workspace-note{align-items:flex-start;flex-wrap:wrap;padding:17px;gap:12px}.engineering-workspace .ew-workspace-note>div{flex:1;min-width:180px}.engineering-workspace .ew-workspace-note button{margin-left:32px}.engineering-workspace .ew-report-overview{grid-template-columns:1fr;gap:24px;padding:22px}.engineering-workspace .engineering-dashboard .eng-banner{height:180px}}
+.engineering-workspace .ew-clickable-row{cursor:pointer}
+.engineering-workspace .ew-clickable-row:hover{background:#f1f7fd}
+.engineering-workspace .ew-clickable-row:focus-visible{outline:2px solid #0875ef;outline-offset:-2px}
+.engineering-workspace .ew-clickable-row[aria-disabled=true]{cursor:wait}
+.engineering-workspace .ew-all-applications .ew-records-heading{padding:18px 20px}
+.engineering-workspace .ew-all-applications .ew-filters{padding:12px 20px}
+.engineering-workspace .ew-all-applications .ew-table{table-layout:fixed;min-width:680px}
+.engineering-workspace .ew-all-applications .ew-table th{padding:10px 14px;white-space:normal;overflow-wrap:anywhere}
+.engineering-workspace .ew-all-applications .ew-table th:nth-child(1){width:20%}
+.engineering-workspace .ew-all-applications .ew-table th:nth-child(2){width:37%}
+.engineering-workspace .ew-all-applications .ew-table th:nth-child(3){width:25%}
+.engineering-workspace .ew-all-applications .ew-table th:nth-child(4){width:18%}
+.engineering-workspace .ew-all-applications .ew-table td{padding:11px 14px;line-height:1.45;overflow-wrap:anywhere}
+.engineering-workspace .ew-all-applications .ew-table td:nth-child(2){min-width:0;max-width:none}
+.engineering-workspace .ew-all-applications .ew-table td>strong{max-width:none}
+.engineering-workspace .ew-all-applications .ew-reference{white-space:normal;overflow-wrap:anywhere}
+.engineering-workspace .ew-all-applications .ew-cell-secondary{margin-top:3px}
+.engineering-workspace .ew-all-applications .ew-status{padding:4px 7px;max-width:100%}
+.engineering-workspace .ew-all-applications .ew-table-footer{padding:11px 20px}
+/* Actions belong only to the All Application queue. */
+.engineering-workspace .ew-all-applications .ew-table{min-width:780px}
+.engineering-workspace .ew-all-applications .ew-table th:nth-child(1){width:18%}
+.engineering-workspace .ew-all-applications .ew-table th:nth-child(2){width:31%}
+.engineering-workspace .ew-all-applications .ew-table th:nth-child(3){width:24%}
+.engineering-workspace .ew-all-applications .ew-table th:nth-child(4){width:17%}
+.engineering-workspace .ew-all-applications .ew-table th:nth-child(5){width:10%}
+.engineering-workspace .ew-all-applications .ew-actions-cell{overflow-wrap:normal}
+.engineering-workspace .ew-all-applications .ew-action-trigger{margin-inline:auto;display:flex;align-items:center;justify-content:center;width:32px;height:32px;cursor:pointer;color:#35516a;border:1px solid #dce7f0;border-radius:5px;background:#fff}
+.engineering-workspace .ew-all-applications .ew-action-trigger:hover{background:#edf5fd}
+.ew-action-popup{position:fixed;inset:auto;margin:0;width:170px;padding:6px;border:1px solid #d7e5f1;border-radius:8px;background:#fff;box-shadow:0 8px 24px #15345026}
+.ew-action-popup>button{display:block;width:100%;padding:10px 8px;border:0;border-radius:5px;background:#fff;color:#176bb6;font-size:13px;font-weight:650;white-space:nowrap;text-align:left}
+.ew-action-popup>button:hover{background:#edf5fd}
+.ew-action-popup>button:focus-visible{outline:2px solid #2382d9;outline-offset:-2px}
+/* Compact, readable Engineering application details popup. */
+.engineering-workspace .modal:has(.engineering-detail-popup){max-width:980px;height:auto;max-height:calc(100dvh - 40px)}
+.engineering-workspace .modal:has(.engineering-detail-popup)>.permit-modal-header{padding:10px 16px}
+.engineering-workspace .modal:has(.engineering-detail-popup)>.permit-modal-header h2{font-size:24px;font-weight:750}
+.engineering-workspace .engineering-detail-popup{padding:10px 14px;font-size:16px;color:#203447}
+.engineering-detail-popup .heading-row{margin-bottom:10px;gap:12px}
+.engineering-detail-popup .heading-row h1{font-size:27px}
+.engineering-detail-popup .heading-row p{font-size:16px;margin-top:5px;color:#4e657a;line-height:1.5}
+.engineering-detail-popup .heading-row .link-button{font-size:15px!important;margin-bottom:7px!important}
+.engineering-detail-popup .tabs{margin-bottom:10px;gap:18px;overflow-x:auto}
+.engineering-detail-popup .tab{font-size:16px;padding:10px 0;color:#4e657a;flex-shrink:0}
+.engineering-detail-popup .tab.active{color:#167453;font-weight:700}
+.engineering-detail-popup .application-overview{gap:8px}
+.engineering-detail-popup .panel{margin-bottom:10px}
+.engineering-detail-popup .panel-head{padding:10px 14px}
+.engineering-detail-popup .panel-head h2{font-size:20px;font-weight:750}
+.engineering-detail-popup .panel-head p{font-size:16px;line-height:1.5;margin-top:4px;color:#4e657a}
+.engineering-detail-popup .panel-body{padding:10px 14px}
+.engineering-detail-popup .field{margin-bottom:10px}
+.engineering-detail-popup .field>span{font-size:16px;font-weight:650;color:#25445f}
+.engineering-detail-popup .field :is(input,select,textarea){font-size:16px;padding:7px 10px}
+.engineering-detail-popup .engineering-status-help{font-size:16px;line-height:1.5;margin:6px 0 8px;color:#4e657a}
+.engineering-detail-popup .form-actions{margin-top:8px;padding-top:6px}
+.engineering-detail-popup .btn{font-size:15px;min-height:36px;padding:8px 12px}
+.engineering-detail-popup .badge{font-size:14px;white-space:normal}
+.engineering-detail-popup :is(th,td){font-size:16px;padding:9px 12px}
+.engineering-detail-popup td strong{font-size:16px}
+.engineering-detail-popup td small{font-size:14px}
+@media(max-width:700px){.engineering-workspace .engineering-detail-popup{padding:12px}.engineering-detail-popup .heading-row{flex-wrap:wrap}.engineering-detail-popup .heading-row h1{font-size:23px}.engineering-detail-popup .panel-head{flex-wrap:wrap}.engineering-detail-popup .tabs{gap:8px}}
+/* Smaller Engineering application form popup. */
+.engineering-workspace .permit-modal:has(#engineering-form-title){max-width:980px;height:calc(100dvh - 80px);max-height:820px}
+.engineering-workspace .permit-modal:has(#engineering-form-title)>.permit-modal-header{padding:12px 18px}
+.engineering-workspace .permit-modal:has(#engineering-form-title)>.permit-modal-body{padding:12px}
+@media(max-width:700px){.engineering-workspace .permit-modal:has(#engineering-form-title){height:calc(100dvh - 32px);max-height:none}}
+/* Readable document labels in the Engineering application popup. */
+.engineering-detail-popup .document strong{font-size:17px;line-height:1.45;font-weight:700}
+.engineering-detail-popup .document small{display:block;font-size:14px;line-height:1.5;margin-top:5px;color:#4e657a}
+/* Keep status and remarks alongside each other in the application popup. */
+.engineering-detail-popup .engineering-status-update>.panel-head{display:none}
+.engineering-detail-popup .engineering-status-update fieldset{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:18px;align-items:start}
+.engineering-detail-popup .engineering-status-update fieldset>.field{min-width:0;margin-bottom:0}
+.engineering-detail-popup .engineering-status-update fieldset>.field:first-of-type{grid-column:1;grid-row:1}
+.engineering-detail-popup .engineering-status-update fieldset>.field:nth-of-type(2){grid-column:2;grid-row:1}
+.engineering-detail-popup .engineering-status-update fieldset>.engineering-status-help:first-of-type{grid-column:1;grid-row:2}
+.engineering-detail-popup .engineering-status-update fieldset>.engineering-status-help:nth-of-type(2){grid-column:2;grid-row:2}
+.engineering-detail-popup .engineering-status-update select{width:100%;min-width:0;max-width:100%}
+.engineering-detail-popup .engineering-status-update .form-actions{grid-column:1 / -1}
+@media(max-width:700px){.engineering-detail-popup .engineering-status-update fieldset{display:block}.engineering-detail-popup .engineering-status-update fieldset>.field{margin-top:10px}}
+.engineering-workspace .engineering-workspace-pages :is(.ew-table td,.ew-table td>strong,.ew-reference){line-height:1.45}
+.engineering-workspace .engineering-workspace-pages .ew-reference{white-space:normal;overflow-wrap:anywhere}
+.engineering-workspace .engineering-workspace-pages .ew-cell-secondary{line-height:1.5}
+.engineering-workspace .engineering-workspace-pages .ew-status{line-height:1.4}
+.engineering-workspace .engineering-notifications .panel-head h2{font-size:23px}
+.engineering-workspace .engineering-notifications :is(.panel-head p,.ew-page-header p,.notification p){font-size:16px}
+.engineering-workspace .engineering-notifications .notification strong{font-size:17px}
+.engineering-workspace .engineering-notifications .notification small{font-size:14px}
+.engineering-workspace .ew-export-actions{display:flex;justify-content:flex-end;margin-bottom:16px}
+
+/* Preserve Engineering tab inputs while showing only the selected tab. */
+.engineering-workspace .application-detail-tab[hidden]{display:none!important}
+.engineering-workspace .evaluation-detail-tab>.panel>.panel-head{display:none}
+.engineering-workspace .evaluation-detail-tab .form-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:start}
+.engineering-workspace .evaluation-detail-tab .form-grid>.field{min-width:0}
+@media(max-width:700px){.engineering-workspace .evaluation-detail-tab .form-grid{grid-template-columns:1fr}}
+/* Black outlines for Engineering review form fields. */
+.engineering-workspace .engineering-detail-popup :is(.evaluation-detail-tab,.engineering-status-update) .field :is(select,textarea,input){border-color:#000}
+.engineering-workspace .engineering-detail-popup .field textarea[name="instructions"]{border-color:#000}
+.engineering-workspace .engineering-detail-popup>.notice[role="status"]{font-size:18px;font-weight:700;line-height:1.5;color:#125b3d;background:#e2f4e8;border:1px solid #278653;border-left-width:5px;padding:14px 16px}.engineering-workspace .ew-table td>strong.ew-applicant-name{color:#000}
+.overview-document-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:stretch}
+.overview-document-actions>.panel{margin-bottom:0;display:flex;flex-direction:column;min-width:0}
+.overview-document-actions>.panel>.panel-head{flex:1;align-items:flex-start}
+.overview-document-actions>.panel>.panel-body{display:flex;align-items:center}
+@media(max-width:600px){.overview-document-actions{grid-template-columns:minmax(0,1fr)}}
+.engineering-workspace .engineering-workspace-pages.ew-all-applications .ew-table th{white-space:nowrap;overflow-wrap:normal;word-break:normal}
+.engineering-workspace .engineering-workspace-pages.ew-all-applications :is(.ew-table td,.ew-table td>strong,.ew-reference){line-height:1.45}
+.engineering-workspace .engineering-workspace-pages.ew-all-applications .ew-cell-secondary{line-height:1.5}
+.engineering-workspace .engineering-workspace-pages.ew-all-applications .ew-status{line-height:1.4}
+.engineering-workspace .ew-all-applications .ew-table{table-layout:fixed;min-width:1080px}
+.engineering-workspace .ew-all-applications .ew-table th:nth-child(1){width:18%}
+.engineering-workspace .ew-all-applications .ew-table th:nth-child(2){width:22%}
+.engineering-workspace .ew-all-applications .ew-table th:nth-child(3){width:24%}
+.engineering-workspace .ew-all-applications .ew-table th:nth-child(4){width:14%}
+.engineering-workspace .ew-all-applications .ew-table th:nth-child(5){width:14%}
+.engineering-workspace .ew-all-applications .ew-table th:nth-child(6){width:8%}
+.engineering-workspace .ew-all-applications .ew-table :is(th,td){padding-left:16px;padding-right:16px;vertical-align:middle}
+.engineering-workspace .ew-all-applications .ew-table td{padding-top:14px;padding-bottom:14px}
+.engineering-workspace .ew-all-applications .ew-table :is(th,td):last-child{text-align:center;padding-left:8px;padding-right:8px;white-space:nowrap;overflow-wrap:normal;word-break:normal}
+.engineering-workspace .ew-all-applications .ew-table .ew-reference{white-space:nowrap;overflow-wrap:normal}
+.engineering-workspace .ew-all-applications .ew-table .ew-status{max-width:100%;white-space:normal}
+.engineering-workspace .ew-all-applications .ew-table td:nth-child(5)>span:first-child{white-space:nowrap}
+.engineering-workspace .ew-assigned-applications .ew-table{table-layout:fixed;min-width:940px}
+.engineering-workspace .ew-assigned-applications .ew-table th:nth-child(1){width:20%}
+.engineering-workspace .ew-assigned-applications .ew-table th:nth-child(2){width:25%}
+.engineering-workspace .ew-assigned-applications .ew-table th:nth-child(3){width:29%}
+.engineering-workspace .ew-assigned-applications .ew-table th:nth-child(4){width:19%}
+.engineering-workspace .ew-assigned-applications .ew-table th:nth-child(5){width:7%}
+.engineering-workspace .ew-assigned-applications .ew-table :is(th,td):last-child{text-align:center;padding-left:8px;padding-right:8px}
+
+/* Match MPDC typography across Engineering sidebar pages. Reports and Login Logs
+   already use the same shared components and styles in both offices. */
+.engineering-workspace{--office-heading-size:14px;--office-body-size:10px;--office-table-heading-size:9px;--office-reference-size:9px;--office-status-size:8px;--office-footer-size:8px;--office-empty-heading-size:12px;--office-description-size:12px}
+.engineering-workspace .engineering-workspace-pages .ew-records-heading h2{font-size:var(--office-heading-size)}
+.engineering-workspace .engineering-workspace-pages :is(.ew-records-heading p,.ew-page-header p){font-size:var(--office-description-size)}
+.engineering-workspace .engineering-workspace-pages :is(.ew-search input,.ew-filter select,.ew-reset,.ew-filter-label){font-size:11px}
+.engineering-workspace .engineering-workspace-pages :is(.ew-count,.ew-cell-secondary,.ew-finding-note){font-size:10px}
+.engineering-workspace .engineering-workspace-pages .ew-table th{font-size:var(--office-table-heading-size)}
+.engineering-workspace .engineering-workspace-pages :is(.ew-table td,.ew-table td>strong){font-size:var(--office-body-size);line-height:1.6}
+.engineering-workspace .engineering-workspace-pages .ew-reference{font-size:var(--office-reference-size)}
+.engineering-workspace .engineering-workspace-pages .ew-status{font-size:var(--office-status-size);line-height:1.5}
+.engineering-workspace .engineering-workspace-pages .ew-table-footer{font-size:var(--office-footer-size)}
+.engineering-workspace .engineering-workspace-pages :is(.ew-open-record,.ew-button,.ew-workspace-note button){font-size:10px}
+.engineering-workspace .engineering-workspace-pages .ew-finding{font-size:var(--office-body-size)!important}
+.engineering-workspace .engineering-workspace-pages :is(.ew-workspace-note p,.ew-empty p){font-size:10px}
+.engineering-workspace .engineering-workspace-pages :is(.ew-workspace-note strong,.ew-empty h3){font-size:var(--office-empty-heading-size)}
+.engineering-workspace .engineering-workspace-pages .ew-summary-strip>div>div>span{font-size:10px}
+.engineering-workspace .engineering-workspace-pages .ew-summary-strip strong{font-size:30px}
+/* MPDC Evaluation History uses the standard panel and table text sizes. */
+.engineering-workspace .ew-evaluation-history .ew-records-heading h2{font-size:14px}
+.engineering-workspace .ew-evaluation-history .ew-records-heading p{font-size:11px}
+.engineering-workspace .ew-evaluation-history .ew-table th{font-size:9px}
+.engineering-workspace .ew-evaluation-history :is(.ew-table td,.ew-table td>strong,.ew-reference){font-size:11px}
+.engineering-workspace .ew-evaluation-history .ew-status{font-size:9px}
+.engineering-workspace .ew-evaluation-history .ew-table-footer{font-size:10px}
+@media(min-width:1500px){.engineering-workspace{--office-heading-size:16px;--office-body-size:11px;--office-table-heading-size:10px;--office-reference-size:10px;--office-status-size:9px}}
+@media(max-width:1150px){.engineering-workspace{--office-heading-size:12px;--office-footer-size:7px}.engineering-workspace .eng-top-title strong{font-size:18px}}
+@media(max-width:740px){.engineering-workspace{--office-heading-size:14px;--office-body-size:11px;--office-table-heading-size:10px;--office-reference-size:10px;--office-status-size:9px;--office-footer-size:8px;--office-description-size:11px}.engineering-workspace .eng-top-title strong{font-size:16px}}
+@media(max-width:400px){.engineering-workspace{--office-table-heading-size:9px;--office-reference-size:8px;--office-status-size:8px;--office-footer-size:7px}.engineering-workspace .eng-top-title strong{font-size:15px}.engineering-workspace .eng-top-title small{font-size:8px}}
+@media(max-height:850px){.engineering-workspace .nav-item{font-size:10.5px}}
+@media(max-height:560px){.engineering-workspace .nav-item{font-size:10px}}
+
+/* MPDC For Evaluation layout applied only to Engineering All Applications. */
+.engineering-workspace .ew-all-applications .ew-records{border-color:#e2edf4;border-radius:8px;box-shadow:0 2px 8px #21496605;min-width:0}
+.engineering-workspace .ew-all-applications .ew-records-heading{padding:19px 19px 14px;border-bottom:0;gap:16px}
+.engineering-workspace .ew-all-applications .ew-records-heading h2{color:#102d4e;letter-spacing:-.4px;margin:0}
+.engineering-workspace .ew-all-applications .ew-records-heading p{color:#526c84;line-height:1.6;margin-top:6px}
+.engineering-workspace .ew-all-applications .ew-filters{padding:16px 20px;gap:12px;border-bottom-color:#e2edf4}
+.engineering-workspace .ew-all-applications .ew-search{flex:1 1 200px;min-width:200px;max-width:none;min-height:0;gap:9px;border-color:#d9e2e8;border-radius:5px;color:#6f879e}
+.engineering-workspace .ew-all-applications .ew-search input{padding:10px 0;line-height:1.5;color:#23425e}
+.engineering-workspace .ew-all-applications .ew-search input::placeholder{color:#8395a7}
+.engineering-workspace .ew-all-applications .ew-filter{flex:0 1 210px;min-width:0;max-width:210px;min-height:0;margin-left:0;border-color:#d9e2e8;border-radius:5px;color:#6f879e}
+.engineering-workspace .ew-all-applications .ew-filter select{width:100%;min-width:0;max-width:100%;padding:8px 2px;line-height:1.5;color:#566a7d}
+.engineering-workspace .ew-all-applications .ew-reset{flex:0 0 auto;color:#176bb6}
+.engineering-workspace .ew-all-applications .ew-table-scroll{padding:0 14px}
+.engineering-workspace .ew-all-applications .ew-table{min-width:1080px}
+.engineering-workspace .engineering-workspace-pages.ew-all-applications .ew-table th{background:#edf5fc;color:#284363;letter-spacing:0;text-transform:none;font-weight:750;border-top:0;border-bottom-color:#e1eaf3;padding:14px 12px;white-space:normal;overflow-wrap:break-word;word-break:normal}
+.engineering-workspace .ew-all-applications .ew-table th:first-child{border-radius:4px 0 0 4px}
+.engineering-workspace .ew-all-applications .ew-table th:last-child{border-radius:0 4px 4px 0}
+.engineering-workspace .engineering-workspace-pages.ew-all-applications .ew-table td{height:65px;padding:14px 12px;color:#23425e;border-color:#e9f0f6;line-height:1.6;overflow-wrap:break-word;word-break:normal}
+.engineering-workspace .ew-all-applications .ew-table td>strong.ew-applicant-name{color:#23425e}
+.engineering-workspace .ew-all-applications .ew-table .ew-reference{color:#234d7a;font-weight:600;line-height:1.6}
+.engineering-workspace .ew-all-applications .ew-table tbody tr:hover{background:#f6faff}
+.engineering-workspace .ew-all-applications .ew-table :is(th,td):last-child{text-align:center;padding-left:12px;padding-right:12px;white-space:nowrap}
+.engineering-workspace .engineering-workspace-pages.ew-all-applications .ew-status{padding:3px 7px;border-radius:4px;background:#deecff;color:#0763c2;line-height:1.5}
+.engineering-workspace .engineering-workspace-pages.ew-all-applications .ew-status.positive{background:#d7f3e6;color:#097850}
+.engineering-workspace .engineering-workspace-pages.ew-all-applications .ew-status.warning{background:#fff0c5;color:#835b0c}
+.engineering-workspace .engineering-workspace-pages.ew-all-applications .ew-status.danger{background:#ffebe7;color:#af453b}
+.engineering-workspace .ew-all-applications .ew-action-trigger{margin-inline:auto;border-color:#dce7f0;color:#23425e;border-radius:5px}
+.engineering-workspace .ew-all-applications .ew-action-trigger:hover:not(:disabled){background:#f6faff;border-color:#b9d1e5}
+.engineering-workspace .ew-all-applications .ew-table-footer{padding:13px 20px;background:#fff;border-top-color:#edf3f7;color:#5d778e;line-height:1.7;flex-wrap:wrap}
+@media(max-width:1150px){.engineering-workspace .ew-all-applications .ew-records-heading{padding:17px 15px 13px}}
+@media(max-width:740px){.engineering-workspace .ew-all-applications .ew-records-heading{padding:20px 20px 13px;align-items:flex-start;flex-wrap:wrap}.engineering-workspace .ew-all-applications .ew-filters{padding:14px}.engineering-workspace .ew-all-applications .ew-search{flex-basis:100%;min-width:100%}.engineering-workspace .ew-all-applications .ew-filter{flex:1;max-width:none}.engineering-workspace .ew-all-applications .ew-table-scroll{padding:0 15px}.engineering-workspace .ew-all-applications .ew-table-footer{padding:15px 20px}}
+
+.engineering-workspace .ew-evaluation-history .ew-table{min-width:940px}
+
+.engineering-workspace .ew-history-filters{display:flex;justify-content:space-between;align-items:center;padding:16px 22px;gap:20px}.engineering-workspace .ew-history-filters .ew-search{flex:0 1 300px;max-width:300px;min-width:0}.engineering-workspace .ew-history-permit{width:150px;flex:0 0 150px;margin:0}.engineering-workspace .ew-history-permit select{min-height:40px}.engineering-workspace .ew-history-filters>.btn{min-height:65px}
+@media(max-width:700px){.engineering-workspace .ew-history-filters{gap:14px}.engineering-workspace .ew-history-filters .ew-search{flex-basis:100%;max-width:none}.engineering-workspace .ew-history-permit{flex:1;width:auto}.engineering-workspace .ew-history-filters>.btn{min-height:40px}}

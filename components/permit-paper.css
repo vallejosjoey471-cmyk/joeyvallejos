@@ -1,0 +1,81 @@
+/* A4 portrait paper shared by new and saved permit forms. */
+.unified-building-permit .uf-paper,
+.occupancy-permit .oc-paper{
+ box-sizing:border-box;
+ width:210mm;
+ max-width:100%;
+ min-height:297mm;
+ margin-left:auto;
+ margin-right:auto;
+}
+.unified-building-permit,
+.occupancy-permit{max-width:210mm}
+.occupancy-permit .oc-online-details{max-width:210mm}
+@media(max-width:700px){
+ .unified-building-permit .uf-paper,
+ .occupancy-permit .oc-paper{width:100%;min-height:0}
+}
+@page{size:A4 portrait;margin:10mm}
+@media print{
+ .unified-building-permit,
+ .occupancy-permit{width:100%;max-width:none}
+ .unified-building-permit .uf-paper,
+ .occupancy-permit .oc-paper{width:100%;max-width:none;min-height:0;margin:0;padding:0;box-shadow:none;border:0;overflow:visible}
+ .unified-building-permit .uf-second-page{break-before:page}
+ .saved-permit-heading,.application-qr{display:none!important}
+}
+/* Compact desktop paper fields so A4 width does not create a long legal-like sheet. */
+@media(min-width:701px){
+ .unified-building-permit .uf-paper{padding:6mm}
+ .unified-building-permit .uf-paper-header{margin-bottom:10px}
+ .unified-building-permit .uf-paper-header h2{font-size:13px}
+ .unified-building-permit .uf-application-kind{padding:5px 0 8px;gap:8px}
+ .unified-building-permit .uf-field{padding:3px 6px;gap:2px}
+ .unified-building-permit .uf-field>span{font-size:7px;line-height:1.25}
+ .unified-building-permit .uf-field input{min-height:21px;padding:2px 3px;font-size:10px;line-height:1.3}
+ .unified-building-permit .uf-field textarea{min-height:40px;padding:3px;font-size:10px}
+ .unified-building-permit .uf-box{margin-bottom:7px}
+ .unified-building-permit .uf-box>legend{padding:4px 6px;font-size:9px}
+ .unified-building-permit .uf-subheading{padding:3px 6px;font-size:8px}
+ .unified-building-permit .uf-scope-grid{padding:7px 6px;gap:5px 8px;grid-template-columns:repeat(4,minmax(0,1fr))}
+ .unified-building-permit .uf-scope-grid label{font-size:9px}
+ .unified-building-permit .uf-signature-space{min-height:34px;padding:12px 6px 5px;font-size:8px}
+ .unified-building-permit .uf-section-note{padding:5px 6px;font-size:8px}
+ .unified-building-permit .uf-notarial-space{min-height:52px;padding:8px;font-size:8px}
+ .unified-building-permit .uf-notarial-space span{font-size:8px;margin-top:5px}
+ .unified-building-permit .uf-online-details{margin-top:8px}
+ .unified-building-permit .uf-online-details h3{padding:5px 6px;font-size:9px}
+ .unified-building-permit .uf-online-details>p{padding:5px 6px;font-size:8px}
+ .unified-building-permit .uf-fee-table th,.unified-building-permit .uf-fee-table td{padding:4px;font-size:9px;height:22px}
+ .unified-building-permit .uf-terms{padding:9px 10px}
+ .unified-building-permit .uf-terms li,.unified-building-permit .uf-privacy-statement{font-size:10px;line-height:1.5}
+ .unified-building-permit .uf-owner-signature{margin-top:24px}
+}
+
+/* Make editable fields visible and easy to focus in new permit applications. */
+@media screen {
+ .unified-building-permit:not(.saved-permit) .rn-sheet .uf-field,
+ .occupancy-permit:not(.saved-permit) .oc-field{cursor:text}
+ .unified-building-permit:not(.saved-permit) .rn-sheet input:not([type=checkbox]):not([type=radio]):not([type=hidden]),
+ .occupancy-permit:not(.saved-permit) .oc-field input,
+ .occupancy-permit:not(.saved-permit) .oc-field textarea{
+  box-sizing:border-box;min-width:0;min-height:30px!important;height:auto!important;
+  padding:5px 6px;font-size:14px;line-height:1.4;color:#172d40;
+  background:#f4f9fd;border:1px solid #b9cbd9;border-radius:3px;
+  cursor:text;pointer-events:auto;
+ }
+ .unified-building-permit:not(.saved-permit) .rn-sheet input:not([type=checkbox]):not([type=radio]):not([type=hidden]):hover,
+ .occupancy-permit:not(.saved-permit) .oc-field input:hover,
+ .occupancy-permit:not(.saved-permit) .oc-field textarea:hover{border-color:#5286ae}
+ .unified-building-permit:not(.saved-permit) .rn-sheet input:not([type=checkbox]):not([type=radio]):not([type=hidden]):focus,
+ .occupancy-permit:not(.saved-permit) .oc-field input:focus,
+ .occupancy-permit:not(.saved-permit) .oc-field textarea:focus{
+  outline:2px solid #1976bc;outline-offset:1px;border-color:#1976bc;background:#fff;
+ }
+ .unified-building-permit:not(.saved-permit) .rn-sheet .uf-field{padding:4px;gap:3px}
+ .unified-building-permit:not(.saved-permit) .rn-sheet .uf-field>span{line-height:1.35}
+ .unified-building-permit:not(.saved-permit) .rn-location-row .uf-field,
+ .unified-building-permit:not(.saved-permit) .rn-location-street .uf-field,
+ .unified-building-permit:not(.saved-permit) .rn-quantities-costs .uf-field,
+ .unified-building-permit:not(.saved-permit) .rn-id-row .uf-field{flex-direction:column;align-items:stretch}
+}

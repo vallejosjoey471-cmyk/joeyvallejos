@@ -1,0 +1,8 @@
+'use client';
+import {LogOut} from 'lucide-react';
+import './sidebar-account.css';
+export default function SidebarAccount({name,role,label,busy,onSignOut}:{name:string;role:string;label:string;busy:boolean;onSignOut:()=>void}){
+ const initials=name?.split(' ').map(part=>part[0]).slice(0,2).join('').toUpperCase()||'U';
+ const short=role==='engineering'?'EO':role==='mpdc'?'MPDC':role==='admin'?'A':role==='client'?'C':initials;
+ return <div className="sidebar-account"><div className="user-mini sidebar-account-expanded"><div className="avatar">{initials}</div><div><strong>{name}</strong>{name?.trim().toLowerCase()!==label.toLowerCase()&&<small>{label}</small>}</div></div><button type="button" className="icon-button sidebar-sign-out sidebar-account-expanded" aria-label="Sign out" title="Sign out" onClick={onSignOut} disabled={busy}><LogOut size={18}/></button><details className="sidebar-account-collapsed" onBlur={event=>{if(!event.currentTarget.contains(event.relatedTarget as Node))event.currentTarget.open=false;}} onKeyDown={event=>{if(event.key==='Escape'){event.currentTarget.open=false;event.currentTarget.querySelector('summary')?.focus();}}}><summary className="avatar" aria-label={`${label} account options`}>{short}</summary><div className="sidebar-account-popup"><button type="button" disabled={busy} onClick={onSignOut}><LogOut size={17}/>Log out</button></div></details></div>;
+}

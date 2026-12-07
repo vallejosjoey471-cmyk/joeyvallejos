@@ -1,0 +1,16 @@
+node_modules/
+.next/
+.env*
+!.env.example
+*.tsbuildinfo
+.npm-cache/
+.staff-accounts.json
+.demo-clients*
+.tmp/
+
+.vercel
+.openai/
+.env*
+
+.vercel
+.env*

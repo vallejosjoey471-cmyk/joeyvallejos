@@ -1,0 +1,6 @@
+'use client';
+import {useState} from 'react';
+export default function DocumentRevisionForm({kind,fileName,onConfirm,onCancel}:{kind:string;fileName?:string;onConfirm:(reason:string)=>void;onCancel:()=>void}){
+ const [error,setError]=useState('');
+ return <form onSubmit={event=>{event.preventDefault();const reason=String(new FormData(event.currentTarget).get('reason')||'').trim();if(reason.length<5){setError('Enter a revision reason with at least 5 characters.');return;}onConfirm(reason);}}><h2 id="document-revision-title">Reason for revision</h2><p><strong>{kind}</strong>{fileName&&<> - {fileName}</>}</p><label className="field" style={{marginTop:16}}><span>Revision reason <span className="required-marker">*</span></span><textarea name="reason" required minLength={5} placeholder="Describe what is missing, unclear, or needs correction."/></label>{error&&<p role="alert">{error}</p>}<p style={{marginTop:12}}>The reason will appear in your Revision evaluation. Save the evaluation to send it to the client.</p><div className="form-actions"><button type="button" className="btn" onClick={onCancel}>Cancel</button><button type="submit" className="btn primary">Use revision reason</button></div></form>;
+}

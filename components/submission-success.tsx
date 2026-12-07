@@ -1,0 +1,14 @@
+'use client';
+import {useEffect,useRef,useState} from 'react';
+import {CircleCheck,RefreshCw,X} from 'lucide-react';
+import ApplicationQr from './application-qr';
+import {getSupabase} from '../lib/supabase';
+import './submission-success.css';
+type Row=Record<string,any>;
+export default function SubmissionSuccess({application,ownerId,onClose,onGoToApplications}:{application:Row;ownerId:string;onClose:()=>void;onGoToApplications:()=>void}){
+ const [retriedToken,setRetriedToken]=useState('');const [loading,setLoading]=useState(false);const [error,setError]=useState('');
+ const active=useRef(true);useEffect(()=>{active.current=true;return()=>{active.current=false;};},[]);
+ const token=application.tracking_token||retriedToken;
+ async function retry(){setLoading(true);setError('');try{const db=getSupabase();const auth=await db.auth.getUser();if(!active.current)return;if(auth.error||auth.data.user?.id!==ownerId){onClose();return;}const result=await db.from('applications').select('id,applicant_id,reference_number,tracking_token,submitted_at,status').eq('id',application.id).eq('applicant_id',ownerId).single();if(!active.current)return;const session=await db.auth.getSession();if(!active.current)return;if(session.data.session?.user.id!==ownerId){onClose();return;}if(result.error||!result.data?.tracking_token)throw new Error('QR unavailable');setRetriedToken(result.data.tracking_token);}catch{if(active.current)setError('Your application was already created. The tracking QR could not be loaded yet. Try again later from My Applications.');}finally{if(active.current)setLoading(false);}}
+ return <div className="submission-success"><button type="button" className="icon-button ss-close" aria-label="Close submission confirmation" onClick={onClose}><X size={21}/></button><span className="ss-check"><CircleCheck size={34}/></span><p className="ss-eyebrow">APPLICATION RECEIVED</p><h2 id="submission-success-title">Application submitted successfully!</h2><p className="ss-reference"><span>Reference number</span><strong>{application.reference_number}</strong></p><p className="ss-instruction">Save this QR code to track your application&apos;s status and progress.</p><ApplicationQr token={token} reference={application.reference_number} compact/>{!token&&<div className="ss-retry"><p>Your application is submitted. You can safely retry loading the QR without submitting again.</p>{error&&<p role="alert">{error}</p>}<button type="button" className="btn" disabled={loading} onClick={()=>void retry()}><RefreshCw size={15} className={loading?'spin':undefined}/>{loading?'Loading tracking QR...':'Try loading QR again'}</button></div>}<button type="button" className="btn ss-go" onClick={onGoToApplications}>Go to My Applications</button><p className="ss-help">You can download this QR again from My Applications &gt; View &gt; Overview. Keep your tracking link private.</p></div>;
+}

@@ -1,0 +1,20 @@
+.pre-requirement-file{display:flex;align-items:center;gap:10px;margin-top:7px;color:#1264a6;font-size:11px}
+.pre-requirement-file input{max-width:220px;font-size:11px;color:#47627a}
+.pre-requirement-file input::file-selector-button{border:1px solid #cad9e6;border-radius:5px;background:#fff;color:#155d96;padding:6px 9px;cursor:pointer}
+.pre-requirement-pending{padding:10px 12px;border-radius:6px;background:#fff7e8;color:#88520a;font-size:12px;line-height:1.6}
+.pre-requirement-preview{position:relative;width:170px;margin-top:8px}
+.pre-requirement-previews{display:flex;flex-wrap:wrap;gap:9px}
+.pre-requirement-upload-actions{display:flex;align-items:center;gap:10px;margin-top:8px;color:#647b8e;font-size:11px}
+.pre-requirement-preview>img{display:block;width:100%;height:112px;object-fit:cover;border:1px solid #cfdae5;border-radius:6px;background:#fff}
+.pre-requirement-remove-image{position:absolute;top:6px;right:6px;display:grid;place-items:center;width:27px;height:27px;border:1px solid #ffffffaa;border-radius:50%;background:#122638d9;color:#fff;cursor:pointer}
+.pre-requirement-remove-image:hover{background:#b42318}
+.pre-requirement-change{display:inline-flex;position:relative;margin-top:6px;padding:5px 9px;border:1px solid #cad9e6;border-radius:5px;background:#fff;color:#155d96;font-size:11px;cursor:pointer;overflow:hidden}
+.pre-requirement-change input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer}
+@media(max-width:600px){.pre-requirement-file{align-items:flex-start;flex-direction:column}.pre-requirement-file input{max-width:100%}}
+
+.pre-requirement-change.is-full{opacity:.6;cursor:not-allowed}.pre-requirement-change.is-full input{cursor:not-allowed}
+.pre-requirement-scan-error{margin:8px 0 0;padding:10px 12px;font-size:12px;line-height:1.5}
+.pre-requirement-meta{margin-top:5px}
+.pre-requirement-description{display:block;flex:1 1 400px;margin:0;padding:7px 10px;border-left:3px solid #72a8d1;border-radius:4px;background:#edf5fb;color:#36536b;font-size:12px;line-height:1.55}
+.pre-requirement-description strong{display:inline}
+.pre-requirement-image-instruction{display:block;padding:5px 7px;color:#36536b;font-size:11px;line-height:1.35}

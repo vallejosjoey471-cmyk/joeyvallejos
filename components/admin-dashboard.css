@@ -1,0 +1,56 @@
+.admin-banner{justify-content:flex-start;background:#0879e8}
+.admin-banner .eng-banner-image{background-position:right 57%}
+.admin-banner:after{background:linear-gradient(90deg,#064588f5 0%,#0755a6f0 35%,#0866bfa6 52%,#06387105 78%)}
+.admin-banner .eng-banner-copy{width:58%;text-align:left;padding:25px 29px}
+.admin-banner .eng-banner-copy>div{justify-content:flex-start}
+.admin-dashboard .eng-stat.orange{background:linear-gradient(110deg,#fffdf8,#fff5e8)}
+.admin-dashboard .eng-stat.orange .eng-stat-icon{background:#ff8a23;border-radius:50%}
+.admin-dashboard .eng-stat.green{background:linear-gradient(110deg,#f7fffa,#e9f9f0)}
+.admin-dashboard .eng-stat.green .eng-stat-icon{background:#19bd6c;border-radius:50%}
+.admin-dashboard .eng-stat-label{white-space:normal}
+.admin-extra-stats{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:-6px 0 20px}
+.admin-extra-stats button{display:flex;align-items:center;gap:9px;padding:11px 16px;border:1px solid #e1eaf3;background:white;border-radius:6px;color:#425b73;font-size:10px;text-align:left}
+.admin-extra-stats button>svg:first-child{color:#bd8b27}
+.admin-extra-stats button:last-child>svg:first-child{color:#cb6559}
+.admin-extra-stats strong{margin-left:auto;font-family:Manrope,sans-serif;font-size:17px;color:#123455}
+.admin-extra-stats button>svg:last-child{color:#7c96ae}
+.admin-dashboard-grid{grid-template-columns:1fr 1.05fr}
+.admin-chart-legend{display:flex;justify-content:flex-end;gap:17px;padding:0 25px 2px;font-size:10px;color:#43607b}
+.admin-chart-legend span{display:flex;gap:6px;align-items:center}
+.admin-chart-legend i{width:7px;height:7px;border-radius:50%;background:#0878ee}
+.admin-chart-legend span:last-child i{background:#76d6ee}
+.admin-chart{padding:0 15px}
+.admin-chart svg{display:block;width:100%;height:auto;max-height:278px}
+.admin-axis{font-family:'DM Sans',sans-serif;font-size:11px;fill:#58718a}
+.admin-chart-caption{border-top:1px solid #edf3f7;padding:13px 20px;color:#5d778e;font-size:9px;line-height:1.6}
+.admin-statistics{display:flex;flex-direction:column}
+.admin-statistics .admin-chart-caption{margin-top:auto}
+@media(max-height:850px){.admin-shell .eng-brand{padding:10px 18px 9px}.admin-shell .eng-brand>svg{width:27px;height:27px;margin-bottom:5px}.admin-shell .eng-brand strong{font-size:16px}.admin-shell .eng-brand small{font-size:8px;margin-top:4px}.admin-shell .office-label{padding:9px 20px 6px;font-size:8px}.admin-shell .nav-item{padding:6px 11px;min-height:30px;margin:1px 0;font-size:10.5px}.admin-shell .sidebar nav{flex:1}.admin-shell .nav-item.active{padding-left:11px}}
+@media(max-height:560px){.admin-shell .eng-brand{padding:7px 14px}.admin-shell .eng-brand strong{font-size:13px}.admin-shell .nav-item{min-height:24px;padding:3px 10px;margin:0;font-size:9px}.admin-shell .nav-item svg{width:14px;height:14px}}
+@media(max-width:1150px){.admin-banner .eng-banner-copy{width:61%;padding:23px}.admin-extra-stats{gap:10px}}
+@media(max-width:740px){.admin-banner .eng-banner-copy{width:78%;padding:22px}.admin-banner:after{background:linear-gradient(90deg,#064588e6,#0755a6c4 55%,#06387126)}.admin-dashboard-grid{grid-template-columns:1fr}.admin-extra-stats{gap:12px;margin-top:-3px}.admin-extra-stats button{padding:10px;font-size:9px;gap:6px}.admin-extra-stats button>svg:last-child{display:none}.admin-chart{padding:9px}.admin-chart-caption{font-size:9px}.admin-shell .eng-top-title strong{font-size:17px}}
+@media(max-width:400px){.admin-banner .eng-banner-copy{width:90%;padding:18px}.admin-extra-stats{gap:10px}.admin-extra-stats button{font-size:8px;gap:5px}.admin-extra-stats strong{font-size:15px}.admin-shell .eng-top-title strong{font-size:16px}.admin-shell .eng-top-title small{font-size:9px}}
+/* Additional dashboard content uses the existing card and button styling. */
+.admin-dashboard .admin-extra-stats{grid-template-columns:repeat(3,minmax(0,1fr))}
+.admin-dashboard-list,.admin-dashboard-links{padding:0 22px 22px;color:#43607b;font-size:12px;line-height:1.7}
+.admin-dashboard-count{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid #edf3f7}
+.admin-dashboard-count:last-child{border-bottom:0}.admin-dashboard-count strong{color:#123455;font-size:20px}.admin-dashboard-count small{font-size:11px;font-weight:400}
+.admin-dashboard-links{display:flex;flex-direction:column;gap:12px;align-items:stretch}.admin-dashboard-links button{display:flex;align-items:center;gap:9px;justify-content:flex-start;text-align:left}.admin-dashboard-links button>svg:last-child{margin-left:auto}
+.admin-dashboard-activity{padding:12px 0;border-bottom:1px solid #edf3f7}.admin-dashboard-activity:last-child{border-bottom:0}.admin-dashboard-activity strong{color:#123455}.admin-dashboard-activity small{color:#647d92;font-size:10px}
+.admin-permit-records{grid-column:1/-1}.admin-permit-records .eng-table{min-width:880px}
+@media(max-width:740px){.admin-dashboard .admin-extra-stats{grid-template-columns:1fr}.admin-dashboard-list,.admin-dashboard-links{padding:0 20px 20px}}
+
+/* This seven-column table must not inherit the four-column dashboard widths. */
+.admin-dashboard .admin-permit-records{min-width:0;max-width:100%}
+.admin-dashboard .admin-permit-records .eng-table-wrap{max-width:100%;overflow-x:auto}
+.admin-dashboard .admin-permit-records .eng-table{width:100%;min-width:1080px;table-layout:fixed}
+.admin-dashboard .admin-permit-records .eng-table th:nth-child(1){width:16%}
+.admin-dashboard .admin-permit-records .eng-table th:nth-child(2){width:18%}
+.admin-dashboard .admin-permit-records .eng-table th:nth-child(3){width:13%}
+.admin-dashboard .admin-permit-records .eng-table th:nth-child(4){width:22%}
+.admin-dashboard .admin-permit-records .eng-table th:nth-child(5){width:11%}
+.admin-dashboard .admin-permit-records .eng-table th:nth-child(6){width:14%}
+.admin-dashboard .admin-permit-records .eng-table th:nth-child(7){width:6%}
+.admin-dashboard .admin-permit-records .eng-table :is(th,td){vertical-align:middle;line-height:1.6;white-space:normal;word-break:normal;overflow-wrap:break-word;padding:14px 12px}
+.admin-dashboard .admin-permit-records .eng-table :is(th,td):nth-child(5){white-space:nowrap}
+.admin-dashboard .admin-permit-records .eng-status{white-space:normal;word-break:normal;overflow-wrap:normal}

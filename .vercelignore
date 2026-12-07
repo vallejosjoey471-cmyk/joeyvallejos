@@ -1,0 +1,12 @@
+.env*
+.staff-accounts.json
+.demo-clients*
+.tmp/
+.npm-cache/
+.openai/
+node_modules/
+.next/
+*.tsbuildinfo
+scripts/
+supabase/
+innerWidth+2

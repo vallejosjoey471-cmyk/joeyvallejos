@@ -1,0 +1,67 @@
+.mpdc-dashboard .eng-stat.green{background:linear-gradient(110deg,#f6fffc,#eafaf3)}
+.mpdc-dashboard .eng-stat.green .eng-stat-icon{background:#0db77e;border-radius:50%}
+.mpdc-dashboard .eng-stat.blue .eng-stat-icon,.mpdc-dashboard .eng-stat.purple .eng-stat-icon{border-radius:50%}
+.mpdc-pie{width:166px;height:166px;border-radius:50%;flex-shrink:0;display:grid;place-items:center;box-shadow:inset 0 0 0 1px #102c4c05}
+.mpdc-pie>span{max-width:80px;text-align:center;color:#526c84;font-size:11px;line-height:1.6}
+.mpdc-dashboard .eng-card-heading h2{line-height:1.5}
+.mpdc-shell .eng-top-title strong{font-size:20px}
+@media(max-height:850px){.mpdc-shell .nav-item{padding:7px 12px;min-height:32px;margin:2px 0;font-size:10.5px}.mpdc-shell .eng-brand{padding:13px 20px 11px}.mpdc-shell .office-label{padding-top:10px}}
+@media(max-height:560px){.mpdc-shell .nav-item{padding:4px 10px;min-height:26px;margin:0;font-size:10px}.mpdc-shell .eng-brand{padding:7px 16px}}
+@media(min-width:1500px){.mpdc-pie{width:190px;height:190px}}
+@media(max-width:1150px){.mpdc-pie{width:140px;height:140px}.mpdc-shell .eng-top-title strong{font-size:18px}}
+@media(max-width:740px){.mpdc-pie{width:164px;height:164px}.mpdc-shell .eng-top-title strong{font-size:16px}.mpdc-dashboard .eng-stat-label{white-space:normal}}
+@media(max-width:400px){.mpdc-pie{width:140px;height:140px}.mpdc-shell .eng-top-title strong{font-size:15px}.mpdc-shell .eng-top-title small{font-size:8px}.mpdc-dashboard .eng-stat-label{font-size:9px}}
+.mpdc-dashboard .mpdc-stats{grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
+.mpdc-dashboard .eng-stat{padding:17px 12px;gap:10px}.mpdc-dashboard .eng-stat-label{white-space:normal}
+.mpdc-cell-secondary{display:block;font-size:10px;color:#526c84;margin-top:5px;line-height:1.5}
+.mpdc-workspace .eng-card-heading p{font-size:12px;line-height:1.6;color:#526c84;margin-top:6px}
+.mpdc-queue-toolbar{padding:16px 20px;display:flex;gap:12px;flex-wrap:wrap;align-items:center;border-bottom:1px solid #e2edf4}
+.mpdc-queue-toolbar .search{flex:1;min-width:200px}.mpdc-queue-toolbar .filter{max-width:210px}
+.mpdc-permit-tabs{display:flex;gap:6px;flex-wrap:wrap}.mpdc-permit-tabs button{padding:9px 12px;border:1px solid #dce7f0;background:#f3f7fc;color:#173958;border-radius:5px;font-size:11px;font-weight:700;cursor:pointer}.mpdc-permit-tabs button.active{background:#0875ef;border-color:#0875ef;color:white}
+.mpdc-permit-tabs button:focus-visible{outline:3px solid #76b5ff;outline-offset:2px}.mpdc-workspace .mpdc-remarks{white-space:normal;min-width:180px;max-width:300px;overflow-wrap:anywhere}.mpdc-workspace .eng-recent-footer{flex-wrap:wrap;gap:8px}
+@media(max-width:1250px){.mpdc-dashboard .mpdc-stats{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:740px){.mpdc-dashboard .mpdc-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.mpdc-queue-toolbar{padding:14px}.mpdc-queue-toolbar .search{min-width:100%;}.mpdc-workspace .eng-card-heading p{font-size:11px}}
+
+/* MPDC lists have seven columns; the shared dashboard table has four. */
+.mpdc-workspace{min-width:0}
+.mpdc-workspace .eng-table{width:100%;min-width:1080px;table-layout:fixed}
+.mpdc-workspace .eng-table th:nth-child(1){width:15%}
+.mpdc-workspace .eng-table th:nth-child(2){width:24%}
+.mpdc-workspace .eng-table th:nth-child(3){width:13%}
+.mpdc-workspace .eng-table th:nth-child(4){width:12%}
+.mpdc-workspace .eng-table th:nth-child(5){width:13%}
+.mpdc-workspace .eng-table th:nth-child(6){width:15%}
+.mpdc-workspace .eng-table th:nth-child(7){width:8%}
+.mpdc-workspace .eng-table th,.mpdc-workspace .eng-table td{padding:14px 12px;vertical-align:middle;white-space:normal;word-break:normal;overflow-wrap:break-word}
+.mpdc-workspace .eng-table .eng-status,.mpdc-workspace .eng-table .btn,.mpdc-workspace .eng-table .eng-reference{white-space:nowrap;overflow-wrap:normal;word-break:normal}
+.mpdc-workspace .eng-table .mpdc-remarks{min-width:0;max-width:none}
+.mpdc-dashboard .eng-recent{min-width:0}
+.mpdc-dashboard .eng-recent .eng-table{width:100%;min-width:580px}
+.mpdc-dashboard .eng-recent .eng-table th:nth-child(1){width:22%}
+.mpdc-dashboard .eng-recent .eng-table th:nth-child(2){width:29%}
+.mpdc-dashboard .eng-recent .eng-table th:nth-child(3){width:20%}
+.mpdc-dashboard .eng-recent .eng-table th:nth-child(4){width:23%}
+.mpdc-dashboard .eng-recent .eng-table th:nth-child(5){width:6%}
+.mpdc-dashboard .eng-recent .eng-table td{word-break:normal;overflow-wrap:break-word}
+.mpdc-dashboard .eng-recent .eng-status{white-space:nowrap}
+/* MPDC evaluation inputs beside the saved Engineering review. */
+.mpdc-shell .mpdc-evaluation-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:start}
+.mpdc-shell .mpdc-evaluation-form{grid-column:1;grid-row:1;min-width:0}
+.mpdc-shell .mpdc-evaluation-form .form-grid{grid-template-columns:minmax(0,1fr)}
+.mpdc-shell .mpdc-evaluation-records{grid-column:2;grid-row:1;min-width:0}
+.mpdc-shell .mpdc-evaluation-records .notification{padding:0 0 18px;margin-bottom:18px;overflow-wrap:anywhere}
+.mpdc-shell .mpdc-evaluation-records .notification:last-child{margin-bottom:0}
+@media(max-width:700px){.mpdc-shell .mpdc-evaluation-layout{grid-template-columns:minmax(0,1fr);gap:24px}.mpdc-shell .mpdc-evaluation-records{grid-column:1;grid-row:2}}
+
+.mpdc-shell .mpdc-evaluation-layout:not(:has(.mpdc-evaluation-form)) .mpdc-evaluation-records{grid-column:1 / -1;grid-row:1}
+
+/* Keep the evaluation note and save action on one footer row. */
+.mpdc-shell .mpdc-evaluation-form{display:contents}
+.mpdc-shell .mpdc-evaluation-form>.form-grid{grid-column:1;grid-row:1;min-width:0}
+.mpdc-shell .mpdc-evaluation-footer{grid-column:1 / -1;grid-row:2;display:flex;align-items:center;gap:16px;min-width:0}
+.mpdc-shell .mpdc-evaluation-footer>.notice{flex:1;min-width:0;margin:0}
+.mpdc-shell .mpdc-evaluation-footer>.btn{flex:0 0 auto;margin-left:auto}
+@media(max-width:700px){.mpdc-shell .mpdc-evaluation-footer{grid-row:3;flex-wrap:wrap}.mpdc-shell .mpdc-evaluation-footer>.notice{flex-basis:100%}}
+
+.mpdc-shell .mpdc-evaluation-form.revision-mode>.form-grid{grid-column:1 / -1;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}.mpdc-shell .mpdc-evaluation-layout:has(.revision-mode) .mpdc-evaluation-records{grid-column:1 / -1;grid-row:2}.mpdc-shell .mpdc-evaluation-form.revision-mode>.mpdc-evaluation-footer{grid-row:3}.mpdc-evaluation-form .field small{font-weight:400;color:var(--muted)}
+@media(max-width:700px){.mpdc-shell .mpdc-evaluation-form.revision-mode>.form-grid{grid-template-columns:minmax(0,1fr)}}

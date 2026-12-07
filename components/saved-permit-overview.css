@@ -1,0 +1,83 @@
+.application-overview{display:grid;grid-template-columns:minmax(0,1fr);gap:21px}.saved-permit-overview{min-width:0;border:1px solid var(--line);border-radius:7px;background:white;overflow:hidden}.saved-permit-heading{padding:20px 22px;border-bottom:1px solid var(--line)}.saved-permit-heading h2{font-size:14px}.saved-permit-heading p{font-size:11px;color:var(--muted);margin-top:5px}.uf-input-page,.oc-input-paper{min-width:0;margin:0}.oc-input-paper{border:0}.saved-permit input:disabled,.saved-permit textarea:disabled{opacity:1;-webkit-text-fill-color:currentColor;color:#172d40;cursor:default}.saved-permit input[type=radio]:disabled,.saved-permit input[type=checkbox]:disabled{opacity:1;accent-color:#155a8b}.saved-permit b[aria-hidden=true],.saved-permit .uf-online-details>p,.saved-permit .oc-online-details>p{display:none}.saved-permit [hidden]{display:none!important}.saved-permit .uf-form-actions{justify-content:flex-end}.saved-permit textarea:disabled{resize:none}.saved-permit-overview .uf-toolbar,.saved-permit-overview .oc-toolbar{flex-wrap:wrap}
+
+/* Keep saved form navigation on the workspace background. */
+.engineering-shell .permit-modal .saved-permit-overview:has(.saved-permit){background:transparent!important;border:0!important;border-radius:0}
+.engineering-shell .permit-modal .saved-permit-overview .saved-permit-heading{display:none}
+.engineering-shell:not(.admin-shell):not(.mpdc-shell):not(.client-shell) .saved-permit-overview .uf-saved-context{display:none}
+.engineering-shell .permit-modal .saved-permit-overview .uf-page-navigation{background:transparent!important;margin-bottom:14px!important;padding:10px 20px!important}
+.engineering-shell:not(.admin-shell):not(.mpdc-shell):not(.client-shell) .saved-permit-overview:has(.unified-building-permit){background:#fff;border:1px solid var(--line);border-radius:7px;overflow:hidden}
+.engineering-shell:not(.admin-shell):not(.mpdc-shell):not(.client-shell) .saved-permit-overview:has(.unified-building-permit) .saved-permit-heading{background:#fff;border:1px solid var(--line);border-radius:7px 7px 0 0}
+.engineering-shell:not(.admin-shell):not(.mpdc-shell):not(.client-shell) .saved-permit .uf-form-actions{padding-right:0}
+.saved-permit .uf-form-actions{align-items:center}
+.saved-permit .uf-back-to-applications{margin-right:auto;font-size:11px;min-height:40px;text-align:left}
+.engineering-shell:not(.admin-shell):not(.mpdc-shell):not(.client-shell) .saved-permit-overview .oc-toolbar{display:none}
+.engineering-shell:not(.admin-shell):not(.mpdc-shell):not(.client-shell) .saved-permit-overview .oc-input-paper{width:100%;margin-left:auto;margin-right:auto}
+.client-shell .saved-permit-overview .oc-input-paper{width:100%;margin-left:auto;margin-right:auto}
+.client-shell .saved-permit-overview .oc-toolbar{display:none}
+.saved-permit-overview .saved-permit-heading{border-bottom:0}
+.engineering-shell:not(.admin-shell):not(.mpdc-shell):not(.client-shell) .saved-permit-overview:has(.unified-building-permit) .saved-permit-heading{border-bottom:0}
+.engineering-shell:not(.admin-shell):not(.mpdc-shell):not(.client-shell) .saved-permit-overview .uf-page-navigation{background:#fff;margin-bottom:0;padding-bottom:24px}
+.saved-permit-overview .saved-permit-heading{box-sizing:border-box;width:210mm;max-width:100%;margin-left:auto;margin-right:auto}
+/* Remove decorative outlines around the saved-form title and paper. */
+.engineering-shell:not(.admin-shell):not(.mpdc-shell):not(.client-shell) .saved-permit-overview:has(.unified-building-permit) .saved-permit-heading{border:0;border-radius:0}
+.engineering-shell:not(.admin-shell):not(.mpdc-shell):not(.client-shell) .saved-permit-overview .uf-page-navigation{border:0;box-shadow:none}
+.engineering-shell:not(.admin-shell):not(.mpdc-shell):not(.client-shell) .saved-permit-overview .uf-paper{border:0;box-shadow:none}
+.engineering-shell:not(.admin-shell):not(.mpdc-shell):not(.client-shell) .saved-permit-overview .uf-paper{border:1px solid #aeb7c1;box-shadow:0 3px 13px #1736530a}
+
+/* Keep the client's saved application compact and readable on screen. */
+@media screen {
+ .client-shell .saved-permit-overview{max-width:880px;width:100%;margin-inline:auto}
+ .client-shell .saved-permit-overview .saved-permit-heading{width:100%;padding:20px 24px}
+ .client-shell .saved-permit-overview .saved-permit-heading h2{font-size:18px}
+ .client-shell .saved-permit-overview .saved-permit-heading p{font-size:14px;line-height:1.5}
+ .client-shell .saved-permit-overview .unified-building-permit.uf-reference-native{max-width:860px;margin-inline:auto}
+ .client-shell .saved-permit-overview .rn-sheet{min-width:800px;padding:18px 20px;font-size:14px;line-height:1.4}
+ .client-shell .saved-permit-overview .rn-title{white-space:normal;font-size:22px;line-height:1.3}
+ .client-shell .saved-permit-overview .rn-header p{font-size:14px;line-height:1.4}
+ .client-shell .saved-permit-overview .rn-header strong{font-size:15px}
+ .client-shell .saved-permit-overview .rn-sheet .uf-field{padding:5px 6px;gap:3px}
+ .client-shell .saved-permit-overview .rn-sheet .uf-field>span,
+ .client-shell .saved-permit-overview .rn-sheet .uf-check-label,
+ .client-shell .saved-permit-overview .rn-sheet .uf-inline-options label,
+ .client-shell .saved-permit-overview .rn-sheet h4,
+ .client-shell .saved-permit-overview .rn-box-label,
+ .client-shell .saved-permit-overview .rn-name-row>span,
+ .client-shell .saved-permit-overview .rn-address-row>span,
+ .client-shell .saved-permit-overview .rn-location-row>span{font-size:12px;line-height:1.45;white-space:normal;overflow-wrap:anywhere}
+ .client-shell .saved-permit-overview .rn-sheet .uf-field input,
+ .client-shell .saved-permit-overview .rn-sheet .rn-scope-line>input,
+ .client-shell .saved-permit-overview .rn-sheet .rn-other-line>input{font-size:15px;line-height:1.4;height:28px;min-height:28px;padding:3px}
+ .client-shell .saved-permit-overview .rn-clearances,
+ .client-shell .saved-permit-overview .rn-reference-numbers,
+ .client-shell .saved-permit-overview .rn-output-address,
+ .client-shell .saved-permit-overview .rn-output-address output,
+ .client-shell .saved-permit-overview .rn-consent-content>p,
+ .client-shell .saved-permit-overview .rn-notarial p,
+ .client-shell .saved-permit-overview .rn-notarial-person{font-size:12px;line-height:1.5}
+ .client-shell .saved-permit-overview .rn-location-row .uf-field,
+ .client-shell .saved-permit-overview .rn-location-street .uf-field,
+ .client-shell .saved-permit-overview .rn-quantities-costs .uf-field,
+ .client-shell .saved-permit-overview .rn-schedule .uf-field,
+ .client-shell .saved-permit-overview .rn-id-row .uf-field,
+ .client-shell .saved-permit-overview .rn-credential-row .uf-field{flex-direction:column;align-items:stretch}
+ .client-shell .saved-permit-overview .rn-address-row{grid-template-columns:repeat(4,minmax(0,1fr))}
+ .client-shell .saved-permit-overview .rn-scope>.rn-three-columns,
+ .client-shell .saved-permit-overview .rn-occupancy>.rn-three-columns{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+ .client-shell .saved-permit-overview .rn-occupancy-options{gap:6px 10px}
+ .client-shell .saved-permit-overview .rn-supervisor-signature{padding-inline:14px}
+ .client-shell .saved-permit-overview .rn-supervisor-signature>strong,
+ .client-shell .saved-permit-overview .rn-supervisor-signature>span{white-space:normal;font-size:12px;text-align:center}
+ .client-shell .saved-permit-overview .rn-consent-signature{padding-inline:10px}
+ .client-shell .saved-permit-overview .rn-notarial-person{margin-left:0;margin-right:0;gap:10px}
+ .client-shell .saved-permit-overview .rn-psa>strong{white-space:normal;font-size:10px}
+ .client-shell .saved-permit-overview .uf-page-navigation,
+ .client-shell .saved-permit-overview .uf-form-actions .btn{font-size:14px}
+ .client-shell .saved-permit-overview .uf-fee-table th,
+ .client-shell .saved-permit-overview .uf-fee-table td{font-size:13px;padding:7px}
+ .client-shell .saved-permit-overview .oc-field>span{font-size:13px}
+ .client-shell .saved-permit-overview .oc-field input,
+ .client-shell .saved-permit-overview .oc-field textarea{font-size:15px}
+}
+.saved-permit-print-actions{display:flex;justify-content:flex-end;align-items:center;gap:12px;padding:12px 20px}@media print{.saved-permit-print-actions{display:none!important}}
+
+.saved-permit-office-edit-note{position:sticky;top:0;z-index:2;padding:12px 18px;background:#eaf6ff;border-bottom:1px solid #b8d8ee;color:#124d75;font-size:14px;font-weight:700}.saved-permit-overview:has(.saved-permit-office-edit-note) .saved-permit input:not([type=checkbox]):not([type=radio]),.saved-permit-overview:has(.saved-permit-office-edit-note) .saved-permit textarea{background:#fff!important;color:#172d40!important;-webkit-text-fill-color:#172d40!important;pointer-events:auto!important;cursor:text!important;border:1px solid #8199ac!important;min-height:28px}.saved-permit-overview:has(.saved-permit-office-edit-note) .saved-permit input[type=checkbox],.saved-permit-overview:has(.saved-permit-office-edit-note) .saved-permit input[type=radio]{pointer-events:auto!important;cursor:pointer!important}.saved-permit-engineering-actions{position:sticky;bottom:0;z-index:3;padding:12px;background:#fff;border-top:1px solid var(--line);display:flex;justify-content:flex-end}.saved-permit-engineering-actions .btn{min-height:42px}
